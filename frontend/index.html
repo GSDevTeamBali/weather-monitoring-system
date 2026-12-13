@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>weather data</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3"></script>
+    </head>
+    <body>
+        <header>
+            <h1>WEATHER DATA</h1>
+            <p class="meta">
+                <span id="status">loading...</span>
+                auto-refresh every 5 s
+            </p>
+        </header>
+
+        <main>
+            <section class="chart-panel">
+                <h2>Temperature</h2>
+                <canvas id="temperature-chart"></canvas>
+            </section>
+        </main>
+
+        <script src="app.js"></script>
+    </body>
+</html>

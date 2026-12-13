@@ -10,11 +10,33 @@
     </head>
     <body>
         <header>
-            <h1>WEATHER DATA</h1>
-            <p class="meta">
-                <span id="status">loading...</span>
-                auto-refresh every 5 s
-            </p>
+                        <div>
+                <h1>GreenSchool - Weather Monitoring System</h1>
+                <p class="meta">
+                    <span id="status">loading...</span>
+                    auto-refresh every 5 s
+                </p>
+            </div>
+
+            <div class="filters">
+                <label>
+                    Time
+                    <select id="time-filter">
+                        <option value="all">All</option>
+                        <option value="172800000">48h</option>
+                        <option value="86400000">24h</option>
+                        <option value="43200000">12h</option>
+                        <option value="3600000">1h</option>
+                        <option value="300000">5m</option>
+                    </select>
+                </label>
+                <label>
+                    Device
+                    <select id="device-filter">
+                        <option value="all">All devices</option>
+                    </select>
+                </label>
+            </div>
         </header>
 
         <main>
@@ -22,6 +44,16 @@
                 <h2>Temperature</h2>
                 <canvas id="temperature-chart"></canvas>
             </section>
+            <div class="chart-row">
+                <section class="chart-panel">
+                    <h2>Pressure</h2>
+                    <canvas id="pressure-chart"></canvas>
+                </section>
+                <section class="chart-panel">
+                    <h2>Humidity</h2>
+                    <canvas id="humidity-chart"></canvas>
+                </section>
+            </div>
         </main>
 
         <script src="app.js"></script>

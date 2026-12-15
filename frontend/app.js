@@ -1,4 +1,4 @@
-const API_URL = "http://194.163.180.135:3033";
+const API_URL = location.protocol === "https:" ? "/api" : "http://194.163.180.135:3033";
 const REFRESH_MS = 5000;
 
 const COLORS = [
